@@ -29,3 +29,8 @@ curl https://install.meteor.com/ | sh
 kYg7S625ij1W
 
 # Contributing to the earthref.org Repository
+
+
+# Style Guide
+
+https://github.com/meteor/meteor/wiki/Meteor-Style-Guide
