@@ -8,9 +8,9 @@ Feel free to fork the development or master branches and issue a pull request wi
 
 * Build and run the earthref.org Meteor Application 
 
-# Contributing to the earthref.org Repository
+## Contributing to the earthref.org Repository
 
 
-# Style Guide
+## Style Guide
 
 https://github.com/meteor/meteor/wiki/Meteor-Style-Guide
