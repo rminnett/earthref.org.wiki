@@ -15,7 +15,7 @@ These instructions are intended for a developer who will contribute to the [eart
 * Install [Sublime Text](http://www.sublimetext.com/).
 * Create a project in Sublime Text. Click on Project -> Add Folder to Project -> Select the Destination Path.
 * Save the project in Sublime Text. Click on Project -> Save Project As -> Select the parent directory of the Destination Path for the GitHub repository -> Type a project name (e.g. "earthref.org.sublime-project") -> Save.
-* Install [Meteor](http://meteor.com) -> Save.
+* Install [Meteor](http://meteor.com).
 * Create a new Build System in Sublime Text. Click on Tools -> Build System -> New Build System -> Replace the contents of the file with the JSON below -> Save the file as "Meteor EarthRef.org.sublime-build".
 ```
 {
