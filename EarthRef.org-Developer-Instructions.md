@@ -7,6 +7,7 @@ These instructions are intended for a developer who will contribute to the [eart
 ## Retrieve the EarthRef.org Online Application
 
 * [Create a GitHub account](https://github.com/join), if you do not already have one.
+* Fork the [earthref.org](https://github.com/earthref/earthref.org) repository into your GitHub account.
 * [Download and install SourceTree](http://www.sourcetreeapp.com/) for local Git version control since it includes support for the [Git Flow](http://danielkummer.github.io/git-flow-cheatsheet/) branching model. The software is free to use, but requires free registration with a valid email for continued use.
 * Clone the earthref.org repository to a local working directory on your machine by adding your GitHub account to SourceTree.
  * On Windows you click on File -> Clone/New -> Clone Repository Tab -> Globe Button -> Edit Accounts -> Add -> Choose GitHub as the Hosting Service -> Enter your GitHub credentials -> OK -> Select earthref.org -> OK -> Set the Destination Path -> Clone.
