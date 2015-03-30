@@ -14,7 +14,7 @@ These instructions are intended for a developer who will contribute to the [eart
  * On Mac OS you click on File -> New/Clone -> Gear Icon -> Settings -> Add Account -> Choose GitHub as the Host -> Enter your GitHub credentials -> OK -> Close -> Remote -> Clone next to earthref.org -> Set the Destination Path -> Clone. If you have already added your GitHub account to SourceTree, you may simply be able to select the earthref.org repository and clone it.
 * Install [Sublime Text](http://www.sublimetext.com/).
 * Create a project in Sublime Text. Click on Project -> Add Folder to Project -> Select the Destination Path.
-* Save the project in Sublime Text. Click on Project -> Save Project As -> Select the parent directory of the Destination Path for the GitHub repository -> Type "earthref.org" -> Save.
+* Save the project in Sublime Text. Click on Project -> Save Project As -> Select the parent directory of the Destination Path for the GitHub repository -> Type a project name (e.g. "earthref.org.sublime-project") -> Save.
 * Install [Meteor](http://meteor.com) -> Save.
 * Create a new Build System in Sublime Text. Click on Tools -> Build System -> New Build System -> Replace the contents of the file with the JSON below -> Save the file as "Meteor EarthRef.org.sublime-build".
 ```
