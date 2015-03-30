@@ -19,7 +19,8 @@ These instructions are intended for a developer who will contribute to the [eart
 * Create a new Build System in Sublime Text. Click on Tools -> Build System -> New Build System -> Replace the contents of the file with the JSON below -> Save the file as "Meteor EarthRef.org.sublime-build".
 ```
 {
-  "working_dir": ""
+  "working_dir": "${project_path:${folder}}/earthref.org",
+  "shell_cmd": "pkill node; find . -name '*.js' -not -path './.meteor/*' -exec sh -c 'js-beautify -r -s 2 -m 2 -j true \"{}\"' \\; ; meteor"
 }
 ```
 
