@@ -9,8 +9,8 @@ These instructions are intended for a developer who will contribute to the [eart
 * [Create a GitHub account](https://github.com/join), if you do not already have one.
 * [Download and install SourceTree](http://www.sourcetreeapp.com/) for local Git version control since it includes support for the [Git Flow](http://danielkummer.github.io/git-flow-cheatsheet/) branching model. The software is free to use, but requires free registration with a valid email for continued use.
 * Clone the earthref.org repository to a local working directory on your machine by adding your GitHub account to SourceTree.
-** On Windows you click on File -> Clone/New -> Clone Repository Tab -> Globe Button -> Edit Accounts -> Add -> Choose GitHub as the Hosting Service -> Enter your GitHub credentials -> OK -> Select earthref.org -> OK -> Set the Destination Path -> Clone.
-** On Mac OS you click on File -> New/Clone -> Gear Icon -> Settings -> Add Account -> Choose GitHub as the Host -> Enter your GitHub credentials -> OK -> Close -> Remote -> Clone next to earthref.org -> Set the Destination Path -> Clone.
+ * On Windows you click on File -> Clone/New -> Clone Repository Tab -> Globe Button -> Edit Accounts -> Add -> Choose GitHub as the Hosting Service -> Enter your GitHub credentials -> OK -> Select earthref.org -> OK -> Set the Destination Path -> Clone.
+ * On Mac OS you click on File -> New/Clone -> Gear Icon -> Settings -> Add Account -> Choose GitHub as the Host -> Enter your GitHub credentials -> OK -> Close -> Remote -> Clone next to earthref.org -> Set the Destination Path -> Clone.
 * Install [Sublime Text](http://www.sublimetext.com/).
 * Create a project in Sublime Text. Click on Project -> Add Folder to Project -> Select the Destination Path.
 * Save the project in Sublime Text. Click on Project -> Save Project As -> Choose a file name (e.g. earthref.org.sublime-project in the parent directory of the Destination Path for the GitHub repository).
